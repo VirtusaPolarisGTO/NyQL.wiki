@@ -12,7 +12,8 @@ $DSL.select {
          INNER_JOIN (Song.alias("s")) ON (alb.id, s.album_id)
      }
 
-     // which columns to fetch (projection). If this is empty, then all columns will be fetched
+     // which columns to fetch (projection). 
+     // If this is empty, then all columns will be fetched
      FETCH ()
 
      // conditions to select
@@ -24,7 +25,8 @@ $DSL.select {
      // group by clause
      GROUP_BY (alb.year)
      HAVING {
-            // conditions of single grouped record. Similar to content of WHERE clause
+            // conditions of single grouped record. 
+            // Similar to content of WHERE clause
      }
 
      // set of columns to order
@@ -45,7 +47,7 @@ $DSL.insert {
      // target table to insert data
      TARGET (Song.alias("s"))
 
-     // a collection of field values to set in the record using parameter values
+    // a collection of field values to set in the record using parameter values
     // see parameter section for more information
      DATA (
           "title":  PARAM("title"),
