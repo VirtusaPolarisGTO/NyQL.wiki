@@ -6,6 +6,7 @@
   * [Update Query](https://github.com/VirtusaPolarisGTO/NyQL/blob/dev/docs/query-update.md)
   * [Delete Query](https://github.com/VirtusaPolarisGTO/NyQL/blob/dev/docs/query-delete.md)
 * [Batch Queries](https://github.com/VirtusaPolarisGTO/NyQL/blob/dev/docs/batch-queries.md)
+* [Unions](https://github.com/VirtusaPolarisGTO/NyQL/blob/dev/docs/queries-union.md)
 * [Clauses](https://github.com/VirtusaPolarisGTO/NyQL/blob/dev/docs/clauses.md)
   * [Where](https://github.com/VirtusaPolarisGTO/NyQL/blob/dev/docs/clauses.md#where)
   * [Join](https://github.com/VirtusaPolarisGTO/NyQL/blob/dev/docs/clauses.md#join)
