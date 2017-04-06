@@ -1,1 +1,23 @@
 Welcome to the NyQL wiki!
+
+* Queries
+  * [Select Query](https://github.com/VirtusaPolarisGTO/NyQL/blob/dev/docs/query-select.md)
+  * [Insert Query](https://github.com/VirtusaPolarisGTO/NyQL/blob/dev/docs/query-inserts.md)
+  * [Update Query](https://github.com/VirtusaPolarisGTO/NyQL/blob/dev/docs/query-update.md)
+  * [Delete Query](https://github.com/VirtusaPolarisGTO/NyQL/blob/dev/docs/query-delete.md)
+* [Batch Queries](https://github.com/VirtusaPolarisGTO/NyQL/blob/dev/docs/batch-queries.md)
+* [Clauses](https://github.com/VirtusaPolarisGTO/NyQL/blob/dev/docs/clauses.md)
+  * [Where](https://github.com/VirtusaPolarisGTO/NyQL/blob/dev/docs/clauses.md#where)
+  * [Join](https://github.com/VirtusaPolarisGTO/NyQL/blob/dev/docs/clauses.md#join)
+* [Query Result](https://github.com/VirtusaPolarisGTO/NyQL/blob/dev/docs/nyresult.md)
+* [Parameters](https://github.com/VirtusaPolarisGTO/NyQL/blob/dev/docs/parameters.md)
+* [Functions](https://github.com/VirtusaPolarisGTO/NyQL/blob/dev/docs/functions.md)
+  * [Arithmetic](https://github.com/VirtusaPolarisGTO/NyQL/blob/dev/docs/functions.md#arithmetic-functions)
+  * [Date/Time](https://github.com/VirtusaPolarisGTO/NyQL/blob/dev/docs/functions.md#datetime-functions)
+  * [Epochs](https://github.com/VirtusaPolarisGTO/NyQL/blob/dev/docs/functions.md#epoch-related-functions)
+  * [Aggregation](https://github.com/VirtusaPolarisGTO/NyQL/blob/dev/docs/functions.md#aggregation-functions)
+  * [Text/String](https://github.com/VirtusaPolarisGTO/NyQL/blob/dev/docs/functions.md#string-functions)
+  * [Math](https://github.com/VirtusaPolarisGTO/NyQL/blob/dev/docs/functions.md#math-functions)
+  * [Casting](https://github.com/VirtusaPolarisGTO/NyQL/blob/dev/docs/functions.md#casting-functions)
+* [Transactions](https://github.com/VirtusaPolarisGTO/NyQL/blob/dev/docs/transactions.md)
+* [Temporary Tables](https://github.com/VirtusaPolarisGTO/NyQL/blob/dev/docs/temp-tables.md)
