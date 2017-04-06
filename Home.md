@@ -1,4 +1,4 @@
-Welcome to the NyQL wiki!
+# Welcome to the NyQL wiki!
 
 * Queries
   * [Select Query](https://github.com/VirtusaPolarisGTO/NyQL/blob/dev/docs/query-select.md)
@@ -21,3 +21,5 @@ Welcome to the NyQL wiki!
   * [Casting](https://github.com/VirtusaPolarisGTO/NyQL/blob/dev/docs/functions.md#casting-functions)
 * [Transactions](https://github.com/VirtusaPolarisGTO/NyQL/blob/dev/docs/transactions.md)
 * [Temporary Tables](https://github.com/VirtusaPolarisGTO/NyQL/blob/dev/docs/temp-tables.md)
+* [Scripts](https://github.com/VirtusaPolarisGTO/NyQL/blob/dev/docs/writing-scripts.md)
+* [DB Specific Queries](https://github.com/VirtusaPolarisGTO/NyQL/blob/dev/docs/native-queries.md)
